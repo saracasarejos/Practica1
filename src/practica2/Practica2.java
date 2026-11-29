@@ -28,5 +28,8 @@ public class Practica2 {
 	public boolean suspenso() {
 	    return this.registro < 5;
 	}
+	public void subirNota() {
+	    this.registro = this.registro + 1;
+	}
 }
 
