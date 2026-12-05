@@ -31,5 +31,8 @@ public class Practica2 {
 	public void subirNota() {
 	    this.registro = this.registro + 1;
 	}
+	public boolean notaValida() {
+	    return this.registro >= 0 && this.registro <= 10;
+	}
 }
 
