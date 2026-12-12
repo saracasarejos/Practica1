@@ -34,5 +34,8 @@ public class Practica2 {
 	public boolean notaValida() {
 	    return this.registro >= 0 && this.registro <= 10;
 	}
+	public boolean notaNoValida() {
+	    return this.registro > 0 && this.registro < 10;
+	}
 }
 
